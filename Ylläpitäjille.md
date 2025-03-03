@@ -69,11 +69,8 @@ ALTER TABLE IF EXISTS public.ryhma
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.ryhma FROM autolainaus;
-REVOKE ALL ON TABLE public.ryhma FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.ryhma TO autolainaus;
-
-GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.ryhma TO autolainaus_opiskelija;
 
 GRANT ALL ON TABLE public.ryhma TO postgres;
 
@@ -115,11 +112,9 @@ ALTER TABLE IF EXISTS public.lainaaja
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.lainaaja FROM autolainaus;
-REVOKE ALL ON TABLE public.lainaaja FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.lainaaja TO autolainaus;
 
-GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.lainaaja TO autolainaus_opiskelija;
 
 GRANT ALL ON TABLE public.lainaaja TO postgres;
 
@@ -195,11 +190,8 @@ ALTER TABLE IF EXISTS public.auto
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.auto FROM autolainaus;
-REVOKE ALL ON TABLE public.auto FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.auto TO autolainaus;
-
-GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.auto TO autolainaus_opiskelija;
 
 GRANT ALL ON TABLE public.auto TO postgres;
 
@@ -238,11 +230,8 @@ ALTER TABLE IF EXISTS public.lainaus
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.lainaus FROM autolainaus;
-REVOKE ALL ON TABLE public.lainaus FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.lainaus TO autolainaus;
-
-GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.lainaus TO autolainaus_opiskelija;
 
 GRANT ALL ON TABLE public.lainaus TO postgres;
 
