@@ -163,3 +163,98 @@ GRANT SELECT ON TABLE public.ajoneuvotyyppi TO autolainaus;
 
 GRANT ALL ON TABLE public.ajoneuvotyyppi TO postgres;
 ```
+
+### Auto-taulu
+
+```sql
+-- Table: public.auto
+
+-- DROP TABLE IF EXISTS public.auto;
+
+CREATE TABLE IF NOT EXISTS public.auto
+(
+    rekisterinumero character varying(7) COLLATE pg_catalog."default" NOT NULL,
+    merkki character varying(30) COLLATE pg_catalog."default" NOT NULL,
+    malli character varying(20) COLLATE pg_catalog."default" NOT NULL,
+    vuosimalli character(4) COLLATE pg_catalog."default" NOT NULL,
+    henkilomaara integer,
+    tyyppi character varying COLLATE pg_catalog."default",
+    vastuuhenkilo character varying(30) COLLATE pg_catalog."default",
+    kuva bytea,
+    CONSTRAINT auto_pk PRIMARY KEY (rekisterinumero),
+    CONSTRAINT ajoneuvotyyppi_fk FOREIGN KEY (tyyppi)
+        REFERENCES public.ajoneuvotyyppi (tyyppi) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+        NOT VALID
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.auto
+    OWNER to postgres;
+
+REVOKE ALL ON TABLE public.auto FROM autolainaus;
+REVOKE ALL ON TABLE public.auto FROM autolainaus_opiskelija;
+
+GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.auto TO autolainaus;
+
+GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.auto TO autolainaus_opiskelija;
+
+GRANT ALL ON TABLE public.auto TO postgres;
+
+COMMENT ON TABLE public.auto
+    IS 'Ajoneuvon perustiedot';
+```
+
+### Lainaus-taulu
+
+```sql
+-- Table: public.lainaus
+
+-- DROP TABLE IF EXISTS public.lainaus;
+
+CREATE TABLE IF NOT EXISTS public.lainaus
+(
+    lainausnumero integer NOT NULL DEFAULT nextval('lainaus_lainausnumero_seq'::regclass),
+    hetu character(11) COLLATE pg_catalog."default" NOT NULL,
+    rekisterinumero character varying(7) COLLATE pg_catalog."default" NOT NULL,
+    palautus timestamp without time zone,
+    lainausaika timestamp with time zone DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT lainaus_pk PRIMARY KEY (lainausnumero),
+    CONSTRAINT auto_lainaus_fk FOREIGN KEY (rekisterinumero)
+        REFERENCES public.auto (rekisterinumero) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION,
+    CONSTRAINT lainaaja_lainaus_fk FOREIGN KEY (hetu)
+        REFERENCES public.lainaaja (hetu) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.lainaus
+    OWNER to postgres;
+
+REVOKE ALL ON TABLE public.lainaus FROM autolainaus;
+REVOKE ALL ON TABLE public.lainaus FROM autolainaus_opiskelija;
+
+GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.lainaus TO autolainaus;
+
+GRANT UPDATE, SELECT, DELETE, INSERT ON TABLE public.lainaus TO autolainaus_opiskelija;
+
+GRANT ALL ON TABLE public.lainaus TO postgres;
+
+COMMENT ON TABLE public.lainaus
+    IS 'Lainaustapahtuman tiedot';
+
+COMMENT ON COLUMN public.lainaus.lainausnumero
+    IS 'Lainaustapahtumalle automaattisesti annettava juokseva numero';
+
+COMMENT ON COLUMN public.lainaus.hetu
+    IS 'Kansallinen henkiltunnus';
+
+COMMENT ON COLUMN public.lainaus.palautus
+    IS 'Palautuksen päivä ja kellonaika';
+```
