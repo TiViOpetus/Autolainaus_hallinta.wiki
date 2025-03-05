@@ -317,3 +317,10 @@ COMMENT ON VIEW public.autoittain
 GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 ```
+# Testiaineistot
+Tietokantapalvelimen toiminta voidaan testata syöttämällä Rasekon autot:
+
+* XUX-682 Volkswagen Caravelle pakettiauto 8 hlö
+* FNK-129 Ford Transit Courier pakettiauto 2 hlö
+* FPB-343 Mini Cooper henkilöauto 4 hlö, automaatti
+* OXZ-915 Volkswagen Golf henkilöauto 5 hlö, automaatti
