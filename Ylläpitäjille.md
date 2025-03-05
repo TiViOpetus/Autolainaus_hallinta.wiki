@@ -89,9 +89,6 @@ COMMENT ON COLUMN public.lainaaja.hetu
 COMMENT ON COLUMN public.lainaaja.sahkoposti
     IS 'Rasekon sähköpostiosoite';
 
-COMMENT ON COLUMN public.lainaaja.ryhma
-    IS 'Ryhmän nimi, esim. auto22B tai henkilökunta';
-
 COMMENT ON COLUMN public.lainaaja.ajokorttiluokka
     IS 'Esim. AB tai ABCE';
 ```
