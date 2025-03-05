@@ -272,7 +272,6 @@ CREATE OR REPLACE VIEW public.ajopaivakirja
     lainaus.hetu,
     lainaaja.sukunimi,
     lainaaja.etunimi,
-    lainaaja.ryhma AS "ryhmä",
     lainaus.lainausaika AS otto,
     lainaus.palautus
    FROM auto
