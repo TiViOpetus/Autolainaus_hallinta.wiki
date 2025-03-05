@@ -60,11 +60,11 @@ Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraa
 CREATE TABLE IF NOT EXISTS public.lainaaja
 (
     hetu character(11) COLLATE pg_catalog."default" NOT NULL,
-    sahkoposti character varying(30) COLLATE pg_catalog."default",
     etunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
     sukunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
     ajokorttiluokka character varying(6) COLLATE pg_catalog."default" NOT NULL,
     automaatti boolean NOT NULL,
+    sahkoposti character varying(30) COLLATE pg_catalog."default"
     CONSTRAINT lainaaja_pk PRIMARY KEY (hetu)
 );
 
