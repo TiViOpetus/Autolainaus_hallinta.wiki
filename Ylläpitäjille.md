@@ -49,40 +49,6 @@ COMMENT ON DATABASE autolainaus
 ## Taulujen luominen
 Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
 
-### Ryhma-taulu
-
-```sql
--- Table: public.ryhma
-
--- DROP TABLE IF EXISTS public.ryhma;
-
-CREATE TABLE IF NOT EXISTS public.ryhma
-(
-    ryhma character varying(50) COLLATE pg_catalog."default" NOT NULL,
-    vastuuhenkilo character varying(50) COLLATE pg_catalog."default",
-    CONSTRAINT ryhma_pk PRIMARY KEY (ryhma)
-)
-
-TABLESPACE pg_default;
-
-ALTER TABLE IF EXISTS public.ryhma
-    OWNER to postgres;
-
-REVOKE ALL ON TABLE public.ryhma FROM autolainaus;
-
-GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.ryhma TO autolainaus;
-
-GRANT ALL ON TABLE public.ryhma TO postgres;
-
-COMMENT ON TABLE public.ryhma
-    IS 'Opiskelijan luokka';
-
-COMMENT ON COLUMN public.ryhma.ryhma
-    IS 'Ryhmän nimi, esim. auto22B tai henkilökunta';
-
-COMMENT ON COLUMN public.ryhma.vastuuhenkilo
-    IS 'Vastuuopettaja tai lähiesimies';
-```
 
 ### Lainaaja-taulu
 
@@ -97,14 +63,10 @@ CREATE TABLE IF NOT EXISTS public.lainaaja
     sahkoposti character varying(30) COLLATE pg_catalog."default",
     etunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
     sukunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
-    ryhma character varying(50) COLLATE pg_catalog."default" NOT NULL,
     ajokorttiluokka character varying(6) COLLATE pg_catalog."default" NOT NULL,
-    CONSTRAINT lainaaja_pk PRIMARY KEY (hetu),
-    CONSTRAINT ryhma_lainaaja_fk FOREIGN KEY (ryhma)
-        REFERENCES public.ryhma (ryhma) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION
-)
+    automaatti boolean NOT NULL,
+    CONSTRAINT lainaaja_pk PRIMARY KEY (hetu)
+);
 
 TABLESPACE pg_default;
 
@@ -122,7 +84,7 @@ COMMENT ON TABLE public.lainaaja
     IS 'Lainaajan (opiskelija tai ope) perustiedot';
 
 COMMENT ON COLUMN public.lainaaja.hetu
-    IS 'Kansallinen henkiltunnus';
+    IS 'Kansallinen henkilötunnus';
 
 COMMENT ON COLUMN public.lainaaja.sahkoposti
     IS 'Rasekon sähköpostiosoite';
@@ -174,6 +136,7 @@ CREATE TABLE IF NOT EXISTS public.auto
     vuosimalli character(4) COLLATE pg_catalog."default" NOT NULL,
     henkilomaara integer,
     tyyppi character varying COLLATE pg_catalog."default",
+    automaatti boolean NOT NULL,
     vastuuhenkilo character varying(30) COLLATE pg_catalog."default",
     kuva bytea,
     CONSTRAINT auto_pk PRIMARY KEY (rekisterinumero),
@@ -242,7 +205,7 @@ COMMENT ON COLUMN public.lainaus.lainausnumero
     IS 'Lainaustapahtumalle automaattisesti annettava juokseva numero';
 
 COMMENT ON COLUMN public.lainaus.hetu
-    IS 'Kansallinen henkiltunnus';
+    IS 'Kansallinen henkilötunnus';
 
 COMMENT ON COLUMN public.lainaus.palautus
     IS 'Palautuksen päivä ja kellonaika';
@@ -261,7 +224,6 @@ Raportit ja osa käyttöliittymän listoista perustuu näkymiin. Sovellus tarvit
 CREATE OR REPLACE VIEW public.ajossa
  AS
  SELECT lainaus.rekisterinumero,
-    lainaaja.ryhma,
     (lainaaja.etunimi::text || ' '::text) || lainaaja.sukunimi::text AS kuljettaja
    FROM lainaaja
      JOIN lainaus ON lainaaja.hetu = lainaus.hetu
