@@ -44,7 +44,8 @@ Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan kä
 
 ## Raportit
 
-![image](https://github.com/user-attachments/assets/922db150-b460-44a1-8415-ab8b8e98b13d)
+![image](https://github.com/user-attachments/assets/e949d209-b2f1-448e-89d5-748fa84d97dd)
+
 
 ## Käyttäjien ja autojen poistaminen
 
