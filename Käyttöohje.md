@@ -43,9 +43,11 @@ Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan kä
 
 
 ## Raportit
+Raporttit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan talletuvat autojen lainaus- ja palautusajat sekä kenellä auto on ollut käytössä. Raporttisivu näyttää seuraavalta:
 
 ![image](https://github.com/user-attachments/assets/e949d209-b2f1-448e-89d5-748fa84d97dd)
 
+_Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluista ajotiedoista (`Ajopaivakirja`) tai autoittain lajitellusta ajopäiväkirjasta (`Autoittain`). Raporttjeja voi tarkastella tietystä päivämäärästä alkaen (2) ja haluttuun päivämäärään asti (3). Oletuksena rajaus on vuoden alusta kuluvaan päivään. Tarvittaessa tulokset voidaan rajata tietyyn henkilöön henkilötunnuksen perusteella (4), tai tiettyyn autoon rekisterinumeron perusteella (4). Sekä henkilö- että autorajoitusta voi käyttää samanaikaisesti. Yhdessä aikarajausten kanssa voidaan selvittää esim. tietyn auton käyttöä haluttuna päivänä._
 
 ## Käyttäjien ja autojen poistaminen
 
