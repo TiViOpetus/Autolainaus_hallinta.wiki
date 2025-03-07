@@ -14,7 +14,12 @@
 
 ## Autojen lisääminen
 
-![image](https://github.com/user-attachments/assets/aa2b2b6d-b4fa-4927-bd47-7cbd90bd1212)
+![image](https://github.com/user-attachments/assets/d4c3988c-44ae-4036-bce7-77a514d23958)
+
+### Auton kuva
+
+
+
 
 ## Raportit
 
