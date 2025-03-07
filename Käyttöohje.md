@@ -2,17 +2,26 @@
 
 ## Sovelluksen käyttöönotto
 
-![image](https://github.com/user-attachments/assets/80e4a89a-035b-4a41-a61c-1e4e32d70d5b)
+![image](https://github.com/user-attachments/assets/4cd42f61-e525-4354-9f86-a68a49e73648)
 
-![image](https://github.com/user-attachments/assets/74a5bd89-5fb0-41ed-8805-9d3e85583911)
+![image](https://github.com/user-attachments/assets/4b3b7d9f-2f8b-4562-ba70-eaa86c72a0d4)
+
 
 
 ## Käyttäjien lisääminen
 
+![image](https://github.com/user-attachments/assets/fd618848-08a6-4677-ad54-54a44bdcddc7)
+
 ## Autojen lisääminen
+
+![image](https://github.com/user-attachments/assets/aa2b2b6d-b4fa-4927-bd47-7cbd90bd1212)
 
 ## Raportit
 
+![image](https://github.com/user-attachments/assets/922db150-b460-44a1-8415-ab8b8e98b13d)
+
 ## Käyttäjien ja autojen poistaminen
 
+![image](https://github.com/user-attachments/assets/f548cd96-e089-4ab5-9d40-ea6a72d3aeb9)
 
+![image](https://github.com/user-attachments/assets/8becb3dc-7c45-4d9d-b87c-a39186417592)
