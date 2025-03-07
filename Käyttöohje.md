@@ -14,9 +14,7 @@ Jos tietokanta on asennettu samaan tietokoneeseen hallintasovelluksen kanssa ase
 
 _Tietokantapalvelimen oletusasetukset_
 
-Kysy käytettävä salasana tietokantapalvelimen pääkäyttäjältä. Salasanan tallenetaan tietokoneelle salakirjoitettuna ja se syötetään kun järestelmä otetaan käyttöön tai jos salasana halutaan tietoturvasyistä muuttaa.
-
-
+Kysy käytettävä salasana tietokantapalvelimen pääkäyttäjältä. Salasanan tallenetaan tietokoneelle salakirjoitettuna ja se syötetään, kun järestelmä otetaan käyttöön tai jos salasana halutaan tietoturvasyistä muuttaa.
 
 ## Käyttäjien lisääminen
 Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varattuihin kentiin ja paina `Tallenna`-painiketta. Taulukossa näkyvät aiemmin tallennettujen henkilöiden tiedot. Samaa henkilöä ei voi rekisteröidä kahdesti. 
@@ -31,10 +29,14 @@ Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen:
 _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virheimoitus kuitataan painamalla `OK`-painiketta (1). Jos haluaa teknisen selityksen virheen syystä, se saadaan painikkeell (2), jonka nimi on `Show Details...`. Se näyttää ruudun jossa on tietokantapalvelimen antama englannin kielinen virheilmoitus. Sen saa piiloon painamalla painiketta `Hide Details` (2)._
 
 ## Autojen lisääminen
+Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä, mukaanlukien kuljettaja. Automaattivaihteistolla varustetuissa autoissa rastitetaan ko. vaihtoehto. Lisätietona merkitään auton vastuuhenkilön nimi. Sen ei tarvitse olla tietokannassa, vaan kyseessä on vapaamuotoinen tieto. Ruudun alareunassa olevassa taulukossa näkyvät aiemmin syötettyjen ajoneuvojen tiedot
 
 ![image](https://github.com/user-attachments/assets/d4c3988c-44ae-4036-bce7-77a514d23958)
 
+_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
+
 ### Auton kuva
+Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
 ![image](https://github.com/user-attachments/assets/9c94e2de-e5d8-40f0-81ba-4977cb2c628d)
 
