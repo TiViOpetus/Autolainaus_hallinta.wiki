@@ -18,6 +18,7 @@
 
 ### Auton kuva
 
+![image](https://github.com/user-attachments/assets/9c94e2de-e5d8-40f0-81ba-4977cb2c628d)
 
 
 
