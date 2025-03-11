@@ -242,16 +242,17 @@ GRANT ALL ON TABLE public.ajossa TO postgres;
 
 -- DROP VIEW public.vapaana;
 
-CREATE OR REPLACE VIEW public.vapaana
- AS
- SELECT rekisterinumero,
+CREATE VIEW public.vapaana
+AS
+   SELECT rekisterinumero,
     merkki,
     malli,
+    automaatti,
     henkilomaara
    FROM auto
-  WHERE NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
+   WHERE NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
            FROM ajossa))
-  ORDER BY rekisterinumero;
+   ORDER BY rekisterinumero;
 
 ALTER TABLE public.vapaana
     OWNER TO postgres;
