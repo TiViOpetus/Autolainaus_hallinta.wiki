@@ -214,7 +214,10 @@ Raportit ja osa käyttöliittymän listoista perustuu näkymiin. Sovellus tarvit
 ### Ajossa-näkymä
 
 ```sql 
-SELECT lainaus.rekisterinumero,
+
+CREATE OR REPLACE VIEW public.vapaana
+ AS
+   SELECT lainaus.rekisterinumero,
  	merkki,
 	malli,
 	auto.automaatti,
@@ -228,8 +231,8 @@ SELECT lainaus.rekisterinumero,
 ALTER TABLE public.ajossa
     OWNER TO postgres;
 
-GRANT SELECT ON VIEW public.ajossa TO autolainaus;
-GRANT ALL ON VIEW public.ajossa TO postgres;
+GRANT SELECT ON TABLE public.ajossa TO autolainaus;
+GRANT ALL ON TABLE public.ajossa TO postgres;
 ```
 
 ### Vapaana-näkymä
