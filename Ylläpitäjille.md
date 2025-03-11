@@ -35,6 +35,7 @@ COMMENT ON ROLE autolainaus IS 'Autolainaus-sovellusten käyttäjätunnus autola
 CREATE DATABASE autolainaus
     WITH
     OWNER = postgres
+    TEMPLATE =template0
     ENCODING = 'WIN1252'
     LC_COLLATE = 'Finnish_Finland.1252'
     LC_CTYPE = 'Finnish_Finland.1252'
@@ -46,6 +47,10 @@ CREATE DATABASE autolainaus
 COMMENT ON DATABASE autolainaus
     IS 'Rasekon auto-osaston ajopäiväkirjasovellus';
 ```
+
+> :bulb: PGAdimin 4 saattaa ilmoittaa, että tietokantaa ei voi luda transaktion (tapahtuman sisällä). Poista koodista kommentit ja kommentin lisäys. Kommentin voi sen jälkeen lisätä suorittamalla komennon `COMMENT ON DATABASE autolainaus
+    IS 'Rasekon auto-osaston ajopäiväkirjasovellus';` tietokannan luomisen jälkeen.
+
 ## Taulujen luominen
 Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
 
