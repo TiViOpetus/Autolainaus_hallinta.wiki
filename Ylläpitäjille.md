@@ -166,12 +166,11 @@ COMMENT ON TABLE public.auto
 
 CREATE TABLE IF NOT EXISTS public.lainaus
 (
-    lainausnumero integer NOT NULL DEFAULT nextval('lainaus_lainausnumero_seq'::regclass),
-    hetu character(11) COLLATE pg_catalog."default" NOT NULL,
-    rekisterinumero character varying(7) COLLATE pg_catalog."default" NOT NULL,
+    lainausnumero serial PRIMARY KEY NOT NULL,
+    hetu character(11) NOT NULL,
+    rekisterinumero character varying(7) NOT NULL,
     palautus timestamp without time zone,
     lainausaika timestamp with time zone DEFAULT CURRENT_TIMESTAMP,
-    CONSTRAINT lainaus_pk PRIMARY KEY (lainausnumero),
     CONSTRAINT auto_lainaus_fk FOREIGN KEY (rekisterinumero)
         REFERENCES public.auto (rekisterinumero) MATCH SIMPLE
         ON UPDATE NO ACTION
@@ -180,9 +179,7 @@ CREATE TABLE IF NOT EXISTS public.lainaus
         REFERENCES public.lainaaja (hetu) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
-)
-
-TABLESPACE pg_default;
+);
 
 ALTER TABLE IF EXISTS public.lainaus
     OWNER to postgres;
@@ -204,6 +201,11 @@ COMMENT ON COLUMN public.lainaus.hetu
 
 COMMENT ON COLUMN public.lainaus.palautus
     IS 'Palautuksen päivä ja kellonaika';
+
+-- Rights to use and update lainausnumero serial and the sequence
+GRANT ALL ON SEQUENCE public.lainaus_lainausnumero_seq TO postgres;
+GRANT ALL ON SEQUENCE public.lainaus_lainausnumero_seq TO autolainaus;
+
 ```
 
 ## Näkymät
