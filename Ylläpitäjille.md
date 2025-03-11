@@ -105,11 +105,8 @@ COMMENT ON COLUMN public.lainaaja.ajokorttiluokka
 
 CREATE TABLE IF NOT EXISTS public.ajoneuvotyyppi
 (
-    tyyppi character varying(30) COLLATE pg_catalog."default" NOT NULL,
-    CONSTRAINT ajoneuvotyyppi_pkey PRIMARY KEY (tyyppi)
-)
-
-TABLESPACE pg_default;
+    tyyppi character varying(30) PRIMARY KEY NOT NULL
+);
 
 ALTER TABLE IF EXISTS public.ajoneuvotyyppi
     OWNER to postgres;
