@@ -32,15 +32,6 @@ COMMENT ON ROLE autolainaus IS 'Autolainaus-sovellusten käyttäjätunnus autola
 
 -- DROP DATABASE IF EXISTS autolainaus;
 
-CREATE TABLE IF NOT EXISTS public.lainaaja
-(
-    hetu character(11) PRIMARY KEY  NOT NULL,
-    etunimi character varying(50) NOT NULL,
-    sukunimi character varying(50) NOT NULL,
-    ajokorttiluokka character varying(6) NOT NULL,
-    automaatti boolean NOT NULL,
-    sahkoposti character varying(30)
-    );
 
 COMMENT ON DATABASE autolainaus
     IS 'Rasekon auto-osaston ajopäiväkirjasovellus';
@@ -62,16 +53,14 @@ Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraa
 
 CREATE TABLE IF NOT EXISTS public.lainaaja
 (
-    hetu character(11) COLLATE pg_catalog."default" NOT NULL,
-    etunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
-    sukunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
-    ajokorttiluokka character varying(6) COLLATE pg_catalog."default" NOT NULL,
+    hetu character(11) PRIMARY KEY NOT NULL,
+    etunimi character varying(50) NOT NULL,
+    sukunimi character varying(50) NOT NULL,
+    ajokorttiluokka character varying(6) NOT NULL,
     automaatti boolean NOT NULL,
-    sahkoposti character varying(30) COLLATE pg_catalog."default"
-    CONSTRAINT lainaaja_pk PRIMARY KEY (hetu)
-);
+    sahkoposti character varying(30)
+    );
 
-TABLESPACE pg_default;
 
 ALTER TABLE IF EXISTS public.lainaaja
     OWNER to postgres;
