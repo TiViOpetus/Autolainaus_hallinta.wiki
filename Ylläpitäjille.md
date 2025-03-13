@@ -8,6 +8,7 @@ Sovelluksessa tietokantapalvelimen asetukset määritellään seuraavasti:
 
 ![image](https://github.com/user-attachments/assets/dc57b709-86dd-42c5-a636-3cc04e2c2b41)
 
+> :warning: Jos samassa koneessa on useita PostgreSQL-instansseja, tarkista porttinumero. Oletusporttinumero on käytössä ensimmäisenä asennetussa instanssissa. Seuraavassa instansissa numeroa kasvatetaan 1:llä. Jos hallintasovellus avaa asetusikkunan automaattisesti uudelleen, jokin asetuksista on väärin tai tietokannassa on objekteja, joihin ei ole annettu riittäviä käyttöoikeuksia.
 
 ## Käyttäjätunnukset
 Sovelluksen käyttämistä varten palvelimelle luodaan käyttäjätunnus `autolainaus`. Sen asetukset ovat seuraavat:
