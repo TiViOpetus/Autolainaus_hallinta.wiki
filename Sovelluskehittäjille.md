@@ -31,5 +31,6 @@ Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmointiymp�
 
 Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat kirjastot komennolla `pip install -r requirements.txt`. Sovelluksen toiminta testataan suorittamalla `administrative.py`.
 
-
+# Sovelluksen muuttaminen ajettavaksi tiedostoksi
+Sovellusta voidaan käyttää suoraan lähdekoodista Python-tulkin avulla. Jakelua varten se kannattaa kuitenkin muuttaa ajettavaksi tiedostoksi. Muunnos tehdään **PyInstaller**-ohjelmalla. Ohjelma asennetaan komennolla `pip install -U pyinstaller`. Qt-sovelluksen pääohjelma esikäännetään, jolloin luodaan tarvittavat hakemistot ja konfiguraatiotiedosto tulevia käännöksiä varten. `administrative.py` käännetään komennolla `pyinstaller administrative.py`.
 
