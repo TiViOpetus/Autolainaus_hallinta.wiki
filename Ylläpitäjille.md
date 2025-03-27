@@ -176,7 +176,7 @@ CREATE TABLE IF NOT EXISTS public.lainaus
     hetu character(11) NOT NULL,
     rekisterinumero character varying(7) NOT NULL,
     palautus timestamp without time zone,
-    lainausaika timestamp with time zone DEFAULT CURRENT_TIMESTAMP,
+    lainausaika timestamp without time zone DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT auto_lainaus_fk FOREIGN KEY (rekisterinumero)
         REFERENCES public.auto (rekisterinumero) MATCH SIMPLE
         ON UPDATE NO ACTION
