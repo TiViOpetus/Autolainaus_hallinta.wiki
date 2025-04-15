@@ -227,7 +227,7 @@ Raportit ja osa käyttöliittymän listoista perustuu näkymiin. Sovellus tarvit
 
 ```sql 
 
-CREATE OR REPLACE VIEW public.vapaana
+CREATE OR REPLACE VIEW public.ajossa
  AS
    SELECT lainaus.rekisterinumero,
  	merkki,
@@ -238,7 +238,7 @@ CREATE OR REPLACE VIEW public.vapaana
    FROM lainaaja
      INNER JOIN lainaus ON lainaaja.hetu = lainaus.hetu
      INNER JOIN auto ON lainaus.rekisterinumero = auto.rekisterinumero
-   WHERE lainaus.palautus IS NULL;
+   WHERE lainaus.palautus IS NULL AND auto.kaytettavissa = TRUE;
 
 ALTER TABLE public.ajossa
     OWNER TO postgres;
