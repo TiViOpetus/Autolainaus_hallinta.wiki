@@ -139,6 +139,7 @@ GRANT ALL ON TABLE public.ajoneuvotyyppi TO postgres;
 CREATE TABLE IF NOT EXISTS public.auto
 (
     rekisterinumero character varying(7) PRIMARY KEY NOT NULL,
+    kaytettavissa boolean NOT NULL DEFAULT true
     merkki character varying(30) NOT NULL,
     malli character varying(20) NOT NULL,
     vuosimalli character(4) NOT NULL,
