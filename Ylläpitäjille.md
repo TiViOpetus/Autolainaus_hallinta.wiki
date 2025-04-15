@@ -262,7 +262,7 @@ AS
     automaatti,
     henkilomaara
    FROM auto
-   WHERE NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
+   WHERE auto.kaytettavissa = TRUE AND NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
            FROM ajossa))
    ORDER BY rekisterinumero;
 
