@@ -238,7 +238,7 @@ CREATE OR REPLACE VIEW public.ajossa
    FROM lainaaja
      INNER JOIN lainaus ON lainaaja.hetu = lainaus.hetu
      INNER JOIN auto ON lainaus.rekisterinumero = auto.rekisterinumero
-   WHERE lainaus.palautus IS NULL AND auto.kaytettavissa = TRUE;
+   WHERE lainaus.palautusaika IS NULL AND auto.kaytettavissa = TRUE;
 
 ALTER TABLE public.ajossa
     OWNER TO postgres;
