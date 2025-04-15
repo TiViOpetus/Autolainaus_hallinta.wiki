@@ -60,6 +60,11 @@ COMMENT ON DATABASE autolainaus
 ## Taulujen luominen
 Taulujen luominen pitää tehdä käsitemallin mukaissa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
 
+Sovelluksen käsitemalli on seuraavassa kuvassa:
+
+![image](https://github.com/user-attachments/assets/53c028b3-8d89-4072-82f3-4f9f33d64ca9)
+
+Käsitemalli on luotu SQL Power Architect -sovelluksella ja tiedosto löytyy koodi-sivulta [arcitect-tiedostosta](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/dbScripts/autolainaus.architect)
 
 ### Lainaaja-taulu
 
