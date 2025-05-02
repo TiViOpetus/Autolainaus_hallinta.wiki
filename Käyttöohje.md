@@ -72,6 +72,6 @@ Välilehden toimintojen avulla voidaan lisätä ja poistaa ajoneuvotyyppejä tai
 
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/maintenancePage.png)
 
-_Ajoneuvotyypin voi tai ajon tarkoituksen voi lisätä kirjoittamalla tiedon sille varattuun kenttään (1) ja painamalla Lisää-painiketta (2). Painike tulee näkyviin, kun kentää muokataan. Poistaminen tapahtuu valitsemalla tieto listasta (3). Valinta aktivoi Poista-painikkeen._
+_Ajoneuvotyypin voi tai ajon tarkoituksen voi lisätä kirjoittamalla tiedon sille varattuun kenttään (1) ja painamalla Lisää-painiketta (2). Painike tulee näkyviin, kun kentää muokataan. Poistaminen tapahtuu valitsemalla tieto listasta (3). Valinta aktivoi Poista-painikkeen (5). Samalla poistettava tieto näkyy sovelluksen tilarivillä (4)._
 
 
