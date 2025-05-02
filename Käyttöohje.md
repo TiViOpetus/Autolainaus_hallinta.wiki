@@ -1,7 +1,7 @@
 # Autolainaussovelluksen hallintakäyttöliittymä
 Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja henkilökunnan tiedot sekä autojen tiedot. Ne tallentuva tietokantaan, josta saadaan lainauskäyttöliittymän kautta syötetyt ajopäiväkirjatiedot. Sovelluksen käyttölittymä koostuu sivuista ja valikkoriviltä päästään muuttamaan sovelluksen asetuksia ja lukemaan käyttöohjetta.
 
-https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/uiOwerAll.png
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/uiOwerAll.png)
 
 ## Sovelluksen käyttöönotto
 Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuksista. Ne saa sovelluksen ylläpitäjältä. Asetukset löytyvät `Asetukset`-valikosta:
@@ -25,7 +25,7 @@ Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varat
 
 Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen: 
 
-![image](https://github.com/user-attachments/assets/a4e59a8b-8d5f-4abf-b857-00ff6b89d94f)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/lenderError.png)
 
 
 _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virheimoitus kuitataan painamalla `OK`-painiketta (1). Jos haluaa teknisen selityksen virheen syystä, se saadaan painikkeell (2), jonka nimi on `Show Details...`. Se näyttää ruudun jossa on tietokantapalvelimen antama englannin kielinen virheilmoitus. Sen saa piiloon painamalla painiketta `Hide Details` (2)._
@@ -33,15 +33,16 @@ _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virhe
 ## Autojen lisääminen
 Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä, mukaanlukien kuljettaja. Automaattivaihteistolla varustetuissa autoissa rastitetaan ko. vaihtoehto. Lisätietona merkitään auton vastuuhenkilön nimi. Sen ei tarvitse olla tietokannassa, vaan kyseessä on vapaamuotoinen tieto. Ruudun alareunassa olevassa taulukossa näkyvät aiemmin syötettyjen ajoneuvojen tiedot
 
-![image](https://github.com/user-attachments/assets/d4c3988c-44ae-4036-bce7-77a514d23958)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/addNewVehicle.png)
 
-_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
+_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2), ajoneuvon kuva (3) ja tallennuspainike (4)_
 
 ### Auton kuva
 Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
-![image](https://github.com/user-attachments/assets/9c94e2de-e5d8-40f0-81ba-4977cb2c628d)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/openPicture.png)
 
+_Valitse auton kuva (1) ja paina avaa-painiketta (2). Ohjelma etsii kuvia oletuksena käyttänä Kuvat-kansiosta._
 
 
 ## Raportit
