@@ -61,9 +61,17 @@ Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole 
 
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/removeLender.png)
 
-_Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
+_Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (3). Valitun käyttäjän henkilötunnus näkyy sovelluksen tilarivillä (2)_
 
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/update.png)
 
-_Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
+_Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (5). Auton lainaaminen voidaan lopettaa valitsemalla auto (1) ja painamalla Ei lainattavissa -painiketta (4). Auton kuva voidaan päivittää valitsemalla se taulukosta (1), lataamalla uusi kuva (2) ja painamalla Päivitä kuva -painiketta (3)._
+
+## Ylläpito-välilehti
+Välilehden toimintojen avulla voidaan lisätä ja poistaa ajoneuvotyyppejä tai ajon tarkoituksia. Ajononeuvotyyppiä ei voi poistaa, jos järjestelmässä on sen tyyppinen ajoneuvo, jolla on ajopäiväkirjamerkintöjä. Sama pätee ajon tarkoituksiin.
+
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/maintenancePage.png)
+
+_Ajoneuvotyypin voi tai ajon tarkoituksen voi lisätä kirjoittamalla tiedon sille varattuun kenttään (1) ja painamalla Lisää-painiketta (2). Painike tulee näkyviin, kun kentää muokataan. Poistaminen tapahtuu valitsemalla tieto listasta (3). Valinta aktivoi Poista-painikkeen._
+
 
