@@ -59,7 +59,7 @@ _Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluis
 ## Käyttäjien ja autojen poistaminen
 Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole lainaustapahtumia, joissa auto tai käyttäjä olisi osallisena. Tästä syystä käyttäjien ja ajoneuvojen poistaminen tehdään vasta ajopäiväkirjojen arkistoinnin jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vastaa tietokannan pääkäyttäjä.
 
-![image](https://github.com/user-attachments/assets/f548cd96-e089-4ab5-9d40-ea6a72d3aeb9)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/removeLender.png)
 
 _Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
