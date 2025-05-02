@@ -63,7 +63,7 @@ Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole 
 
 _Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
-![image](https://github.com/user-attachments/assets/8becb3dc-7c45-4d9d-b87c-a39186417592)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/update.png)
 
 _Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
