@@ -3,6 +3,8 @@ Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja he
 
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/uiOwerAll.png)
 
+_Sovelluksen ikkunassa näkyy valikko-rivi (1), sivut eri toimenpiteille (2) ja yksityiskohtaiset tiedot (3)._
+
 ## Sovelluksen käyttöönotto
 Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuksista. Ne saa sovelluksen ylläpitäjältä. Asetukset löytyvät `Asetukset`-valikosta:
 
@@ -22,6 +24,8 @@ Kysy käytettävä salasana tietokantapalvelimen pääkäyttäjältä. Salasanan
 Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varattuihin kentiin ja paina `Tallenna`-painiketta. Taulukossa näkyvät aiemmin tallennettujen henkilöiden tiedot. Samaa henkilöä ei voi rekisteröidä kahdesti. 
 
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/addNewLender.png)
+
+_Tietokenttä (1), kentän tyhjennyspainike (2) ja tallennuspainike (3)._
 
 Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen: 
 
