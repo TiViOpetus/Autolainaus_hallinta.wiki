@@ -1,16 +1,18 @@
 # Autolainaussovelluksen hallintakäyttöliittymä
-Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja henkilökunnan tiedot sekä autojen tiedot. Ne tallentuva tietokantaan, josta saadaan lainauskäyttöliittymän kautta syötetyt ajopäiväkirjatiedot.
+Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja henkilökunnan tiedot sekä autojen tiedot. Ne tallentuva tietokantaan, josta saadaan lainauskäyttöliittymän kautta syötetyt ajopäiväkirjatiedot. Sovelluksen käyttölittymä koostuu sivuista ja valikkoriviltä päästään muuttamaan sovelluksen asetuksia ja lukemaan käyttöohjetta.
+
+https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/uiOwerAll.png
 
 ## Sovelluksen käyttöönotto
 Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuksista. Ne saa sovelluksen ylläpitäjältä. Asetukset löytyvät `Asetukset`-valikosta:
 
-![image](https://github.com/user-attachments/assets/4cd42f61-e525-4354-9f86-a68a49e73648)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/openSettingsMenu.png)
 
 _Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa... (2)._ 
 
 Jos tietokanta on asennettu samaan tietokoneeseen hallintasovelluksen kanssa asetukset ovat seuraavat:
 
-![image](https://github.com/user-attachments/assets/4b3b7d9f-2f8b-4562-ba70-eaa86c72a0d4)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/settingsDialog.png)
 
 _Tietokantapalvelimen oletusasetukset_
 
@@ -19,7 +21,7 @@ Kysy käytettävä salasana tietokantapalvelimen pääkäyttäjältä. Salasanan
 ## Käyttäjien lisääminen
 Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varattuihin kentiin ja paina `Tallenna`-painiketta. Taulukossa näkyvät aiemmin tallennettujen henkilöiden tiedot. Samaa henkilöä ei voi rekisteröidä kahdesti. 
 
-![image](https://github.com/user-attachments/assets/fd618848-08a6-4677-ad54-54a44bdcddc7)
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/addNewLender.png)
 
 Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen: 
 
