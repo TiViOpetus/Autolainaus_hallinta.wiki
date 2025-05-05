@@ -357,10 +357,17 @@ COMMENT ON VIEW public.autoittain
 GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 ```
-# Testiaineistot
+## Testiaineistot
 Tietokantapalvelimen toiminta voidaan testata syöttämällä Rasekon autot:
 
 * XUX-682 Volkswagen Transportter 2010 pakettiauto 8 hlö, ei lainattavissa
 * FNK-129 Ford Transit Courier 2018 pakettiauto 2 hlö
 * FPB-343 Mini Cooper henkilöauto 2020 4 hlö, automaatti, sähkö
 * OXZ-915 Volkswagen Golf 2016 henkilöauto 5 hlö, automaatti, hybridi
+
+# Toimenpiteet käyttöliittymän asennuksen jälkeen.
+Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta, käyttäjälle on annettava muokkausoikeudet asetustiedostoon `settings.json` ja auton kuvaan `currentCar.png`. Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivitystä ei tarvita.
+
+https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/userRights.png
+
+_Esimerkissä toimialueen käyttäjille on annettu `modify`-oikeudet `settings.json`-tiedostoon._
