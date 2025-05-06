@@ -366,8 +366,8 @@ Tietokantapalvelimen toiminta voidaan testata syöttämällä Rasekon autot:
 * OXZ-915 Volkswagen Golf 2016 henkilöauto 5 hlö, automaatti, hybridi
 
 # Toimenpiteet käyttöliittymän asennuksen jälkeen.
-Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta, käyttäjälle on annettava muokkausoikeudet asetustiedostoon `settings.json` ja auton kuvaan `currentCar.png`. Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivitystä ei tarvita.
+Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta, käyttäjälle on annettava muokkausoikeudet asetustiedostoon `settings.json` ja auton kuvaan `currentCar.png`. Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivitystä ei tarvita. Windows-käyttöjärjestelmässä tiedosto-oikeuksiin päästää hiiren 2-painikkeella: `Properties - Security - Edit` tai suomenkielisessä käyttöjärjestelmässä `Ominaisuudet - Suojaus - Muokkaa`. Jos kone on liitetty toimialueeseen (domain) annetaan toimialueen käyttäjille `Domain Users`-ryhmän avulla. Jos kone ei ole toimialueessa, oikeudet annetaan koneen käyttäjät ryhmälle `KONENIMI\Users`, jossa `KONENIMI` korvataan koneelle annetulla nimellä.
 
-https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/userRights.png
+![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/userRights.png)
 
 _Esimerkissä toimialueen käyttäjille on annettu `modify`-oikeudet `settings.json`-tiedostoon._
