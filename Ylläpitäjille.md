@@ -371,3 +371,34 @@ Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta,
 ![image](https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/userRights.png)
 
 _Esimerkissä toimialueen käyttäjille on annettu `modify`-oikeudet `settings.json`-tiedostoon._
+
+# Tietojen siirto ja talteenotto
+Ajopäiväkirjat ovat näkymiä, joita ei voi suoraan viedä tiedostoihin. PostgreQSL:n `copy`-komento edellyttää, että tiedot ovat taulussa, ei näkymässä. Jotta ajopäiväkirjat saadaan tallennettua erilliseen tidostoon, näkymän tiedot tallennetaan `siirto`-tauluun, jonka rakenne on seuraava:
+
+```sql
+-- Table: public.siirto
+
+-- DROP TABLE IF EXISTS public.siirto;
+
+CREATE TABLE IF NOT EXISTS public.siirto
+(
+    rekisterinumero character varying(7),
+    merkki character varying(30),
+    malli character varying(30),
+    tarkoitus character varying(30),
+    hetu character varying(11),
+    etunimi character varying(50),
+    sukunimi character varying(50),
+    otto timestamp without time zone,
+    palautus timestamp without time zone
+)
+
+ALTER TABLE IF EXISTS public.siirto
+    OWNER to postgres;
+```
+Näkymän tiedot saadaan kopioitua tähän tauluun seuraavan SQL-skriptin avulla:
+
+```sql
+INSERT INTO public.siirto (SELECT * FROM public.ajopaivakirja)
+```
+Taulun tiedot saadaan vietyä `csv`-tiedostoon PGAdmin ohjelman `Tools - Export`-toiminnon avulla.
