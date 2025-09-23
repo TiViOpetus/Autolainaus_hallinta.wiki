@@ -138,7 +138,7 @@ GRANT ALL ON TABLE public.ajoneuvotyyppi TO postgres;
 CREATE TABLE IF NOT EXISTS public.auto
 (
     rekisterinumero character varying(7) PRIMARY KEY NOT NULL,
-    kaytettavissa boolean NOT NULL DEFAULT true
+    kaytettavissa boolean NOT NULL DEFAULT true,
     merkki character varying(30) NOT NULL,
     malli character varying(20) NOT NULL,
     vuosimalli character(4) NOT NULL,
@@ -238,7 +238,7 @@ COMMENT ON COLUMN public.lainaus.lainausnumero
 COMMENT ON COLUMN public.lainaus.hetu
     IS 'Kansallinen henkilötunnus';
 
-COMMENT ON COLUMN public.lainaus.palautus
+COMMENT ON COLUMN public.lainaus.palautusaika
     IS 'Palautuksen päivä ja kellonaika';
 
 -- Rights to use and update lainausnumero serial and the sequence
