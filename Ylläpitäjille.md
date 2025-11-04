@@ -405,4 +405,4 @@ Näkymän tiedot saadaan kopioitua tähän tauluun seuraavan SQL-skriptin avulla
 ```sql
 INSERT INTO public.siirto (SELECT * FROM public.ajopaivakirja)
 ```
-Taulun tiedot saadaan vietyä `csv`-tiedostoon PGAdmin ohjelman `Tools - Export`-toiminnon avulla.
+Taulun tiedot saadaan vietyä `csv`-tiedostoon PGAdmin ohjelman `Tools - Export`-toiminnon avulla. **DBeaver** ja monet muut ohjelmat osaavat tuottaa CSV-tiedostoja suoraan näkymistä, joten skriptiä ei ole pakko käyttää.
